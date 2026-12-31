@@ -1,36 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
   <title id="title">Obaid Ur Rehman — AI Solutions Partner</title>
-  <desc id="desc">A dark engineering dashboard banner with a subtle grid and connected circuit geometry in indigo, blue, and teal.</desc>
   <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#818CF8"/><stop offset=".55" stop-color="#38BDF8"/><stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#193452"/><stop offset="1" stop-color="#0D1117"/>
+    </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#161B22" stroke-width="1"/>
+      <path d="M32 0H0V32" fill="none" stroke="#818CF8" opacity=".15"/>
     </pattern>
-    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#818CF8" stop-opacity="0.9"/>
-      <stop offset="0.58" stop-color="#38BDF8" stop-opacity="0.8"/>
-      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.82"/>
-    </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0D1117" stop-opacity="1"/>
-      <stop offset="0.56" stop-color="#0D1117" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#0D1117" stop-opacity="0.18"/>
-    </linearGradient>
   </defs>
-  <rect width="1200" height="340" rx="18" fill="#0D1117"/>
-  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
-  <path d="M684 0v64h96v53h92v-37h90v76h97v-46h79M708 340v-72h96v-44h115v58h84v-94h111v42h94M862 0v42h53v36M1032 0v44h54v66M944 340v-36h-72v-42" fill="none" stroke="url(#trace)" stroke-opacity="0.48" stroke-width="1.5"/>
-  <path d="M0 292h1200M734 0v340M914 0v340M1094 0v340" fill="none" stroke="#161B22" stroke-width="1"/>
-  <g fill="#0D1117" stroke="url(#trace)" stroke-width="2">
-    <circle cx="780" cy="64" r="5"/><circle cx="872" cy="117" r="5"/>
-    <circle cx="962" cy="80" r="5"/><circle cx="1054" cy="156" r="5"/>
-    <circle cx="1144" cy="110" r="5"/><circle cx="804" cy="268" r="5"/>
-    <circle cx="919" cy="224" r="5"/><circle cx="1003" cy="282" r="5"/>
-    <circle cx="1087" cy="188" r="5"/><circle cx="1198" cy="230" r="5"/>
+  <rect width="1200" height="300" rx="20" fill="#0D1117"/>
+  <ellipse cx="870" cy="150" rx="330" ry="150" fill="url(#light)"/>
+  <rect x="600" y="12" width="584" height="276" fill="url(#grid)"/>
+  <rect x="48" y="45" width="86" height="4" rx="2" fill="url(#edge)"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#F0F6FC">
+    <text x="46" y="115" font-size="56" font-weight="700">Obaid Ur Rehman</text>
+    <text x="48" y="163" font-size="32" font-weight="600" fill="#38BDF8">AI Solutions Partner</text>
+    <text x="48" y="202" font-size="23" fill="#CBD5E1">Applied AI / Software Engineering</text>
+    <text x="48" y="253" font-size="21" fill="#A5B4C8">From models and data to useful software systems.</text>
+    <path d="M698 80H768Q786 80 786 98V202Q786 220 768 220H698 M786 150H998 M998 80V220 M998 80H1050 M998 220H1050" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
+    <g fill="#38BDF8"><circle cx="786" cy="150" r="5"/><circle cx="998" cy="150" r="5"/></g>
+    <g font-size="20" text-anchor="middle" font-weight="600">
+      <rect x="620" y="53" width="130" height="54" rx="12" fill="#161B22" stroke="#818CF8" stroke-width="2"/>
+      <text x="685" y="87">Data</text>
+      <rect x="620" y="193" width="130" height="54" rx="12" fill="#161B22" stroke="#818CF8" stroke-width="2"/>
+      <text x="685" y="227">Context</text>
+      <rect x="813" y="123" width="158" height="54" rx="12" fill="#161B22" stroke="#38BDF8" stroke-width="2"/>
+      <text x="892" y="157">Reasoning</text>
+      <rect x="1015" y="53" width="150" height="54" rx="12" fill="#161B22" stroke="#2DD4BF" stroke-width="2"/>
+      <text x="1090" y="87">Validation</text>
+      <rect x="1015" y="193" width="150" height="54" rx="12" fill="#161B22" stroke="#2DD4BF" stroke-width="2"/>
+      <text x="1090" y="227">Application</text>
+    </g>
   </g>
-  <rect width="710" height="340" rx="18" fill="url(#fade)"/>
-  <text x="72" y="83" fill="#818CF8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">AI SYSTEMS  /  SOFTWARE ENGINEERING</text>
-  <text x="68" y="158" fill="#F0F3F6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">Obaid Ur Rehman</text>
-  <text x="72" y="203" fill="#38BDF8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600">AI Solutions Partner</text>
-  <text x="72" y="250" fill="#C9D1D9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400">Building useful systems from models, data, and code.</text>
-  <rect x="72" y="278" width="52" height="3" rx="1.5" fill="#2DD4BF"/>
 </svg>
