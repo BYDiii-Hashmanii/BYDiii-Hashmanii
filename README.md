@@ -1,75 +1,94 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Obaid Ur Rehman — AI Solutions Partner building intelligent AI agents, LLM applications and business automation" width="100%">
+  <img src="./assets/profile-banner.svg" alt="Obaid Ur Rehman — AI Solutions Partner building useful systems from models, data, and code" width="100%">
 </p>
 
 <p align="center">
-  <strong>Applied AI, thoughtful engineering, useful software.</strong><br>
-  I build intelligent agents, LLM-powered applications, and automation systems — from model workflows to full-stack products.
+  <a href="#engineering-profile">Profile</a> ·
+  <a href="#technical-ecosystem">Technical ecosystem</a> ·
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#github-insights">GitHub insights</a> ·
+  <a href="#current-focus">Current focus</a> ·
+  <a href="#connect">Connect</a>
 </p>
 
 ---
 
-## About
+## Engineering profile
 
-I’m Obaid Ur Rehman, an AI Solutions Partner interested in making AI systems useful beyond a demo. My projects bring together retrieval and agent workflows, computer vision, and practical application engineering. I care about grounded outputs, clear system boundaries, and building the product around the model — not just the model itself.
+I’m Obaid Ur Rehman, an AI Solutions Partner focused on building useful software around applied AI. My projects explore retrieval and agent workflows, computer vision, and full-stack applications. I enjoy working across the system—from data and model behavior to APIs and the interface—and shaping experiments into practical, understandable tools.
 
-## Technical toolkit
+## Technical ecosystem
 
-**AI and machine learning**  
-![Python](https://img.shields.io/badge/Python-4f46e5?style=flat-square&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-4f46e5?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-4f46e5?style=flat-square&logo=langgraph&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-4f46e5?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-4f46e5?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-4f46e5?style=flat-square&logo=opencv&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-4f46e5?style=flat-square&logo=ollama&logoColor=white)
-
-**Application engineering**  
-![FastAPI](https://img.shields.io/badge/FastAPI-2563eb?style=flat-square&logo=fastapi&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-2563eb?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2563eb?style=flat-square&logo=docker&logoColor=white)
-
-**Retrieval and data**  
-![ChromaDB](https://img.shields.io/badge/ChromaDB-0891b2?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0891b2?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-0891b2?style=flat-square&logo=redis&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-0891b2?style=flat-square)
+**Languages** · <code>Python</code> <code>TypeScript</code> <code>JavaScript</code> <code>C#</code>  
+**AI and machine learning** · <code>LangGraph</code> <code>RAG</code> <code>Sentence Transformers</code> <code>ChromaDB</code> <code>YOLO</code> <code>DeepFace</code>  
+**Applications and APIs** · <code>FastAPI</code> <code>Angular</code> <code>React</code> <code>Node.js</code>  
+**Data** · <code>PostgreSQL</code> <code>pgvector</code> <code>Redis</code> <code>SQLite</code>  
+**Engineering tools** · <code>Docker</code> <code>GitHub Actions</code> <code>pytest</code>
 
 ## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/BYDiii-Hashmanii/FiXFlow">FiXFlow</a></h3>
-      <p>A home-repair service workflow connecting customers, technicians, and service-company owners. Its Angular and FastAPI portals support repair requests, technician matching, job tracking, and invoicing; YOLO photo analysis and local Llama 3.2 guidance assist the customer flow.</p>
-      <p><strong>Built with:</strong> Python · FastAPI · Angular · YOLO · Ollama</p>
+      <h3><a href="https://github.com/BYDiii-Hashmanii/self_Rag">Self-RAG MCP System</a></h3>
+      <p>A retrieval workflow that decides when to search, grades retrieved passages, rewrites weak queries, and checks whether generated answers are supported.</p>
+      <p><strong>Stack:</strong> Python · LangGraph · ChromaDB · Sentence Transformers · FastMCP</p>
+      <p><strong>Engineering:</strong> Conditional graph routing and bounded query-rewrite and regeneration loops.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/BYDiii-Hashmanii/Advanced_Security_camera_system">Intelligent Sentinel</a></h3>
-      <p>A camera-monitoring console combining an Angular interface with a FastAPI recognition service. The documented system includes DeepFace-based matching, reviewable sightings, recipient alert rules, and PostgreSQL event history.</p>
-      <p><strong>Built with:</strong> Python · FastAPI · Angular · DeepFace · OpenCV · PostgreSQL</p>
+      <h3><a href="https://github.com/BYDiii-Hashmanii/company_hr_policies_bot">Company HR Policies Bot</a></h3>
+      <p>A policy-focused assistant combining graph-based conversation flow with short- and long-term memory for handbook questions.</p>
+      <p><strong>Stack:</strong> Python · LangGraph · PostgreSQL · pgvector · Redis · Groq</p>
+      <p><strong>Engineering:</strong> Separates persistent retrieval from caching and conversation state.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/BYDiii-Hashmanii/self_Rag">Self-RAG MCP System</a></h3>
-      <p>A LangGraph retrieval pipeline that grades passages, rewrites weak queries, checks answer support, and bounds regeneration attempts. Includes document ingestion with ChromaDB and an async FastMCP interface.</p>
-      <p><strong>Built with:</strong> Python · LangGraph · ChromaDB · Sentence Transformers · FastMCP</p>
+      <h3><a href="https://github.com/BYDiii-Hashmanii/Advanced_Security_camera_system">Intelligent Sentinel</a></h3>
+      <p>A camera-monitoring console pairing an Angular dashboard with a Python recognition service and PostgreSQL event history.</p>
+      <p><strong>Stack:</strong> Angular · Python · FastAPI · OpenCV · DeepFace · PostgreSQL</p>
+      <p><strong>Engineering:</strong> Connects face matching to reviewable sightings, recipient rules, and cooldown-aware alerts.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/BYDiii-Hashmanii/company_hr_policies_bot">Company HR Policies Bot</a></h3>
-      <p>A policy-focused conversational assistant with graph-based routing and multi-tier conversation memory, using PostgreSQL/pgvector for long-term retrieval and Redis for caching.</p>
-      <p><strong>Built with:</strong> Python · LangGraph · PostgreSQL · pgvector · Redis · Docker</p>
+      <h3><a href="https://github.com/BYDiii-Hashmanii/FiXFlow">FiXFlow</a></h3>
+      <p>A home-repair workflow connecting customers, technicians, and service-company owners through web portals and an API.</p>
+      <p><strong>Stack:</strong> Angular · Python · FastAPI · YOLO · Ollama · SQLite</p>
+      <p><strong>Engineering:</strong> Combines image findings and local-model guidance with booking, job tracking, and invoicing flows.</p>
     </td>
   </tr>
 </table>
 
-## Current interests
+## GitHub insights
 
-Grounded agentic retrieval; reliable LLM applications with memory and tool use; computer vision integrated into end-to-end products; and robust backend, data, and testing practices. My repositories also include hands-on model experiments such as QLoRA fine-tuning.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=818CF8&amp;text_color=C9D1D9&amp;icon_color=38BDF8">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=6366F1&amp;text_color=24292F&amp;icon_color=0284C7">
+    <img src="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=6366F1&amp;text_color=24292F&amp;icon_color=0284C7" alt="Public GitHub account statistics" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=818CF8&amp;text_color=C9D1D9">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=6366F1&amp;text_color=24292F">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=6366F1&amp;text_color=24292F" alt="Most-used languages in public repositories" width="49%">
+  </picture>
+</p>
 
-## GitHub at a glance
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BYDiii-Hashmanii&amp;bg_color=0D1117&amp;color=C9D1D9&amp;line=818CF8&amp;point=38BDF8&amp;area=true&amp;area_color=2DD4BF&amp;hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BYDiii-Hashmanii&amp;bg_color=FFFFFF&amp;color=24292F&amp;line=6366F1&amp;point=0284C7&amp;area=true&amp;area_color=2DD4BF&amp;hide_border=true">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=BYDiii-Hashmanii&amp;bg_color=FFFFFF&amp;color=24292F&amp;line=6366F1&amp;point=0284C7&amp;area=true&amp;area_color=2DD4BF&amp;hide_border=true" alt="Public GitHub contribution activity" width="100%">
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;theme=default">
-  <img src="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;theme=default" alt="GitHub statistics for Obaid Ur Rehman" height="165">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;theme=github_dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;theme=default">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;theme=default" alt="Most-used programming languages across public repositories" height="165">
-</picture>
+*Cards report public GitHub activity through GitHub Readme Stats and GitHub Readme Activity Graph; they require no personal token or repository workflow.*
+
+## Current focus
+
+- Building grounded retrieval and agent workflows with explicit evaluation and bounded self-correction.
+- Exploring useful conversational memory patterns across vector search, PostgreSQL, and Redis.
+- Integrating computer vision and local language models into end-to-end application workflows.
 
 ## Connect
 
-[GitHub](https://github.com/BYDiii-Hashmanii) · [Portfolio source](https://github.com/BYDiii-Hashmanii/My_portfolio)
+[GitHub](https://github.com/BYDiii-Hashmanii) · [Email](mailto:obaidr047@gmail.com) · [Portfolio project source](https://github.com/BYDiii-Hashmanii/My_portfolio)
