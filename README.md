@@ -1,86 +1,75 @@
-# Obaid Ur Rehman
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Obaid Ur Rehman — AI Solutions Partner building intelligent AI agents, LLM applications and business automation" width="100%">
+</p>
 
-**AI Systems & Full-Stack Software Developer**
+<p align="center">
+  <strong>Applied AI, thoughtful engineering, useful software.</strong><br>
+  I build intelligent agents, LLM-powered applications, and automation systems — from model workflows to full-stack products.
+</p>
 
-I build practical AI applications, retrieval systems, and software products that combine strong engineering fundamentals with machine learning and computer vision.
+---
 
 ## About
 
-My work focuses on intelligent systems that move beyond demonstrations: agentic RAG workflows, retrieval and grounding, large-language-model applications, machine learning pipelines, and end-to-end web products. My repositories include backend engineering, database design, model integration, system testing, and responsive frontend development.
+I’m Obaid Ur Rehman, an AI Solutions Partner interested in making AI systems useful beyond a demo. My projects bring together retrieval and agent workflows, computer vision, and practical application engineering. I care about grounded outputs, clear system boundaries, and building the product around the model — not just the model itself.
 
-I am particularly interested in how software architecture, model behavior, and evaluation come together in reliable AI systems.
+## Technical toolkit
 
-## Technical Skills
+**AI and machine learning**  
+![Python](https://img.shields.io/badge/Python-4f46e5?style=flat-square&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-4f46e5?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-4f46e5?style=flat-square&logo=langgraph&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-4f46e5?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-4f46e5?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-4f46e5?style=flat-square&logo=opencv&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-4f46e5?style=flat-square&logo=ollama&logoColor=white)
 
-| Area | Technologies |
-|---|---|
-| Languages | Python, TypeScript, JavaScript, C#, SQL |
-| AI / ML | LangChain, LangGraph, Transformers, TensorFlow, Keras, PyTorch, Scikit-learn, OpenCV, YOLO, DeepFace, LSTMs, ResNet, LoRA fine-tuning |
-| Retrieval | ChromaDB, FAISS, Pinecone, pgvector, embeddings, semantic search, Self-RAG |
-| Frontend | Angular, HTML, CSS, Tailwind CSS, Streamlit |
-| Backend | FastAPI, Flask, Node.js, Express.js, REST APIs |
-| Data & Infrastructure | PostgreSQL, SQLAlchemy, Redis, Docker, Groq, Hugging Face, GitHub Actions |
+**Application engineering**  
+![FastAPI](https://img.shields.io/badge/FastAPI-2563eb?style=flat-square&logo=fastapi&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-2563eb?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2563eb?style=flat-square&logo=docker&logoColor=white)
 
-## Selected Projects
+**Retrieval and data**  
+![ChromaDB](https://img.shields.io/badge/ChromaDB-0891b2?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0891b2?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-0891b2?style=flat-square&logo=redis&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-0891b2?style=flat-square)
 
-### [FiXFlow](https://github.com/BYDiii-Hashmanii/FiXFlow)
+## Selected work
 
-A final-year full-stack application for reporting, diagnosing, and booking home-maintenance repairs. Customers, technicians, and service-company owners share a structured request workflow.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/BYDiii-Hashmanii/FiXFlow">FiXFlow</a></h3>
+      <p>A home-repair service workflow connecting customers, technicians, and service-company owners. Its Angular and FastAPI portals support repair requests, technician matching, job tracking, and invoicing; YOLO photo analysis and local Llama 3.2 guidance assist the customer flow.</p>
+      <p><strong>Built with:</strong> Python · FastAPI · Angular · YOLO · Ollama</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/BYDiii-Hashmanii/Advanced_Security_camera_system">Intelligent Sentinel</a></h3>
+      <p>A camera-monitoring console combining an Angular interface with a FastAPI recognition service. The documented system includes DeepFace-based matching, reviewable sightings, recipient alert rules, and PostgreSQL event history.</p>
+      <p><strong>Built with:</strong> Python · FastAPI · Angular · DeepFace · OpenCV · PostgreSQL</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/BYDiii-Hashmanii/self_Rag">Self-RAG MCP System</a></h3>
+      <p>A LangGraph retrieval pipeline that grades passages, rewrites weak queries, checks answer support, and bounds regeneration attempts. Includes document ingestion with ChromaDB and an async FastMCP interface.</p>
+      <p><strong>Built with:</strong> Python · LangGraph · ChromaDB · Sentence Transformers · FastMCP</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/BYDiii-Hashmanii/company_hr_policies_bot">Company HR Policies Bot</a></h3>
+      <p>A policy-focused conversational assistant with graph-based routing and multi-tier conversation memory, using PostgreSQL/pgvector for long-term retrieval and Redis for caching.</p>
+      <p><strong>Built with:</strong> Python · LangGraph · PostgreSQL · pgvector · Redis · Docker</p>
+    </td>
+  </tr>
+</table>
 
-- Built an Angular frontend and FastAPI backend with role-based workflows, JWT authentication, SQLAlchemy models, and migration support.
-- Added image-based repair analysis with YOLO, offline Ollama assistance, speech transcription, technician ranking, and service-request lifecycle management.
-- Covered contracts, identity, lifecycle behavior, technician ranking, and end-to-end workflows with a pytest suite.
+## Current interests
 
-**Stack:** Python, FastAPI, Angular, TypeScript, SQLAlchemy, PostgreSQL, YOLO, PyTorch, Ollama
+Grounded agentic retrieval; reliable LLM applications with memory and tool use; computer vision integrated into end-to-end products; and robust backend, data, and testing practices. My repositories also include hands-on model experiments such as QLoRA fine-tuning.
 
-### [Self-RAG MCP System](https://github.com/BYDiii-Hashmanii/self_Rag)
+## GitHub at a glance
 
-A retrieval-augmented generation system that evaluates, rewrites, verifies, and regenerates answers before returning them.
-
-- Implemented a LangGraph state machine with retrieval decisions, relevance grading, query rewriting, support grading, and utility evaluation.
-- Added PDF ingestion and content-derived chunk identifiers for repeatable upserts into persistent ChromaDB storage.
-- Exposed retrieval, groundedness checking, collection metadata, and document ingestion through an async FastMCP server.
-
-**Stack:** Python, LangGraph, LangChain, ChromaDB, Sentence Transformers, Groq, FastMCP
-
-### [Company HR Policies Bot](https://github.com/BYDiii-Hashmanii/company_hr_policies_bot)
-
-A conversational HR knowledge system designed around policy retrieval and contextual memory.
-
-- Combined LangGraph routing with PostgreSQL-backed long-term memory, Redis caching, and pgvector embeddings.
-- Added short-term conversation state, token-aware context management, thread APIs, and retrieval response formatting.
-- Containerized the application and supporting services with Docker Compose.
-
-**Stack:** Python, LangGraph, LangChain, PostgreSQL, pgvector, Redis, Groq, Docker
-
-### [Advanced Security Camera System](https://github.com/BYDiii-Hashmanii/Advanced_Security_camera_system)
-
-A real-time monitoring platform for camera input, face recognition, and security event reporting.
-
-- Built a FastAPI backend for camera monitoring, recognition sessions, database persistence, and PDF report generation.
-- Integrated DeepFace, TensorFlow, OpenCV, WebAuthn, and SQLAlchemy in a structured backend.
-- Developed an Angular and Tailwind CSS interface for monitoring and system interaction.
-
-**Stack:** Python, FastAPI, Angular, TypeScript, DeepFace, TensorFlow, OpenCV, PostgreSQL, SQLAlchemy
-
-### [Deforestation and Flood Prediction](https://github.com/BYDiii-Hashmanii/Deforestation_and_Flood_Prediction)
-
-A local inference application for flood probability estimation and forest-cover classification from environmental data.
-
-- Combined tabular flood modeling with LightGBM and raster-based land-cover classification using TensorFlow/Keras.
-- Added geospatial processing with Rasterio and GeoPandas and a FastAPI/Streamlit interface for experimentation.
-- Documented model and inference limitations to distinguish a development demo from an operational environmental system.
-
-**Stack:** Python, TensorFlow, Keras, LightGBM, FastAPI, Streamlit, GeoPandas, Rasterio, OpenCV
-
-## Current Focus
-
-- Designing grounded agentic RAG workflows with observable retrieval and evaluation stages
-- Building reliable LLM integrations with structured state, tool access, caching, and fallback behavior
-- Applying computer vision and machine learning to complete, usable applications
-- Strengthening backend contracts, database design, testing, and deployment practices
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;theme=default">
+  <img src="https://github-readme-stats.vercel.app/api?username=BYDiii-Hashmanii&amp;show_icons=true&amp;hide_border=true&amp;theme=default" alt="GitHub statistics for Obaid Ur Rehman" height="165">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;theme=default">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BYDiii-Hashmanii&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;theme=default" alt="Most-used programming languages across public repositories" height="165">
+</picture>
 
 ## Connect
 
-- [GitHub](https://github.com/BYDiii-Hashmanii)
-- [Portfolio repository](https://github.com/BYDiii-Hashmanii/My_portfolio)
+[GitHub](https://github.com/BYDiii-Hashmanii) · [Portfolio source](https://github.com/BYDiii-Hashmanii/My_portfolio)
