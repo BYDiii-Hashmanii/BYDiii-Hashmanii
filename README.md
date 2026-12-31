@@ -1,406 +1,86 @@
-<div align="center">
+# Obaid Ur Rehman
 
-# OBAID UR RAHMAN
+**AI Systems & Full-Stack Software Developer**
 
-### AI Engineer | Advanced RAG | Agentic AI | Machine Learning | Computer Vision
+I build practical AI applications, retrieval systems, and software products that combine strong engineering fundamentals with machine learning and computer vision.
 
-</div>
+## About
 
----
+My work focuses on intelligent systems that move beyond demonstrations: agentic RAG workflows, retrieval and grounding, large-language-model applications, machine learning pipelines, and end-to-end web products. My repositories include backend engineering, database design, model integration, system testing, and responsive frontend development.
 
-<div align="center" style="margin: 40px 0; padding: 30px 0; border-top: 2px solid #58a6ff; border-bottom: 2px solid #7928ca;">
+I am particularly interested in how software architecture, model behavior, and evaluation come together in reliable AI systems.
 
-I design and build **intelligent systems** that combine advanced retrieval architectures, autonomous AI agents, machine learning, computer vision, and scalable backend infrastructure.
+## Technical Skills
 
-I don't just implement AI—I architect it.
-
-</div>
-
----
-
-## Professional Positioning
-
-> **Businesses don't need more AI. They need AI that actually works.**
-
-I specialize in building production-grade AI systems that think, reason, retrieve, and act. My focus is on systems that solve real problems through intelligent architecture, not quick hacks.
-
----
-
-## What I Build
-
-<table>
-<tr>
-<td width="33%">
-
-### Intelligent AI Systems
-- Advanced RAG Architectures
-- Agentic AI & Autonomous Agents
-- LLM Applications
-- AI Automation
-- Memory & Reasoning Systems
-- Multi-Agent Workflows
-
-</td>
-<td width="33%">
-
-### Machine Intelligence
-- Machine Learning Pipelines
-- Deep Learning & Neural Networks
-- Computer Vision
-- Natural Language Processing
-- Model Fine-Tuning & Optimization
-- Embeddings & Semantic Search
-
-</td>
-<td width="33%">
-
-### Production Engineering
-- Python Backend Systems
-- Node.js Applications
-- REST APIs & Microservices
-- Database Design & Optimization
-- Docker & Container Orchestration
-- AWS & Cloud Deployment
-
-</td>
-</tr>
-</table>
-
----
-
-## Advanced RAG: Core Expertise
-
-Advanced Retrieval-Augmented Generation is where I excel. I move beyond basic RAG by implementing sophisticated evaluation, routing, and feedback mechanisms.
-
-### RAG Pipeline Architecture
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│                     USER QUERY                              │
-└──────────────────────┬──────────────────────────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │    QUERY ANALYSIS & ROUTING   │
-        │  (Intent + Classification)    │
-        └──────────────┬────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │  SEMANTIC RETRIEVAL ENGINE   │
-        │  (Vector + Hybrid Search)    │
-        └──────────────┬────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │   RELEVANCE GRADING & EVAL   │
-        │  (Context Quality Assessment)│
-        └──────────────┬────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │   CONTEXT FILTERING & RANK   │
-        │  (Precision + Redundancy)    │
-        └──────────────┬────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │  LLM GROUNDED GENERATION     │
-        │  (With Retrieved Context)    │
-        └──────────────┬────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │   VERIFICATION & GROUNDING   │
-        │  (Fact Checking Loop)        │
-        └──────────────┬────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │    REGENERATION IF NEEDED    │
-        │  (Fallback & Refinement)     │
-        └──────────────┬────────────────┘
-                       │
-                       ▼
-        ┌──────────────────────────────┐
-        │      FINAL ANSWER OUTPUT     │
-        └──────────────────────────────┘
-```
-
-### Beyond Basic RAG
-
-My RAG implementations include:
-
-- **Query Optimization** — Rewriting, decomposition, and multi-hop retrieval
-- **Intelligent Routing** — Directing queries to the right retrieval strategy
-- **Relevance Grading** — LLM-based evaluation of document relevance
-- **Context Filtering** — Intelligent pruning of irrelevant or redundant context
-- **Grounded Verification** — Ensuring generated answers are factually grounded
-- **Agentic Workflows** — Adding reasoning loops and decision-making
-- **Memory Integration** — Conversation history and context persistence
-- **Adaptive Retrieval** — Dynamic adjustments based on retrieval results
-
----
-
-## Self-Reflective Agentic RAG
-
-My most sophisticated architecture combines agentic reasoning with reflective RAG evaluation.
-
-### Intelligent Feedback Loop
-
-```
-                    ┌─────────────────┐
-                    │   USER QUERY    │
-                    └────────┬────────┘
-                             │
-              ┌──────────────▼───────────────┐
-              │  INITIAL RETRIEVAL & EVAL    │
-              └──────────────┬───────────────┘
-                             │
-              ┌──────────────▼───────────────┐
-              │  RELEVANCE SUFFICIENT?       │
-              └──────────────┬───────────────┘
-                      NO /   │   \ YES
-                        /    │    \
-                   ┌─────────▼────────┐
-                   │  QUERY REWRITE   │
-                   │  & RE-RETRIEVE   │
-                   └─────────┬────────┘
-                             │
-              ┌──────────────▼───────────────┐
-              │   CONTEXT EVALUATION        │
-              │   (Reasoning Agent)         │
-              └──────────────┬───────────────┘
-                             │
-              ┌──────────────▼───────────────┐
-              │  GENERATE WITH VERIFICATION │
-              └──────────────┬───────────────┘
-                             │
-              ┌──────────────▼───────────────┐
-              │  GROUNDING CHECK            │
-              │  (Fact Verification)        │
-              └──────────────┬───────────────┘
-                      PASS / \ FAIL
-                        /    │  \
-            ┌─────────────────▼────────────┐
-            │   FINAL ANSWER GENERATION    │
-            │   (or Regeneration Loop)     │
-            └─────────────────────────────┘
-```
-
-This is not a simple pipeline—it's an **intelligent feedback system** where:
-- The agent evaluates if initial retrieval is sufficient
-- If not, it reformulates the query and retrieves again
-- Context is analyzed for relevance and consistency
-- Generated answers are grounded against the source documents
-- Failed verifications trigger regeneration with refined context
-
-This demonstrates real **AI system architecture**, not just prompt chaining.
-
----
-
-## Technical Stack
-
-### AI & LLM Frameworks
-| Technology | Specialty |
+| Area | Technologies |
 |---|---|
-| **LangChain** | Orchestration & chains |
-| **LangGraph** | Multi-agent workflows |
-| **OpenAI** | GPT-4, GPT-3.5 |
-| **Anthropic Claude** | Advanced reasoning |
-| **Google Gemini** | Multimodal capabilities |
-| **Groq** | Low-latency inference |
-| **Hugging Face** | Open models & transformers |
-| **Model Context Protocol (MCP)** | Standardized AI integrations |
+| Languages | Python, TypeScript, JavaScript, C#, SQL |
+| AI / ML | LangChain, LangGraph, Transformers, TensorFlow, Keras, PyTorch, Scikit-learn, OpenCV, YOLO, DeepFace, LSTMs, ResNet, LoRA fine-tuning |
+| Retrieval | ChromaDB, FAISS, Pinecone, pgvector, embeddings, semantic search, Self-RAG |
+| Frontend | Angular, HTML, CSS, Tailwind CSS, Streamlit |
+| Backend | FastAPI, Flask, Node.js, Express.js, REST APIs |
+| Data & Infrastructure | PostgreSQL, SQLAlchemy, Redis, Docker, Groq, Hugging Face, GitHub Actions |
 
-### Retrieval & Vectors
-| Technology | Specialty |
-|---|---|
-| **Pinecone** | Managed vector database |
-| **FAISS** | Efficient similarity search |
-| **Chroma** | Lightweight embeddings |
-| **pgvector** | PostgreSQL vectors |
-| **PostgreSQL** | Structured + vectors |
-| **Semantic Search** | Dense retrieval |
+## Selected Projects
 
-### Machine Learning & CV
-| Technology | Specialty |
-|---|---|
-| **PyTorch** | Deep learning framework |
-| **TensorFlow** | Large-scale ML |
-| **Scikit-learn** | Classical ML |
-| **OpenCV** | Computer vision |
-| **LoRA / QLoRA** | Efficient fine-tuning |
-| **NLP & Transformers** | Text understanding |
+### [FiXFlow](https://github.com/BYDiii-Hashmanii/FiXFlow)
 
-### Backend Engineering
-| Technology | Specialty |
-|---|---|
-| **Python** | Primary language |
-| **Flask** | Lightweight API framework |
-| **Node.js** | JavaScript backend |
-| **Express.js** | REST API development |
-| **REST APIs** | Scalable integrations |
-| **MongoDB** | NoSQL databases |
-| **PostgreSQL** | Relational databases |
+A final-year full-stack application for reporting, diagnosing, and booking home-maintenance repairs. Customers, technicians, and service-company owners share a structured request workflow.
 
-### Infrastructure & DevOps
-| Technology | Specialty |
-|---|---|
-| **Docker** | Container orchestration |
-| **AWS EC2** | Cloud compute |
-| **Docker Hub** | Image registry |
-| **GitHub** | Version control & CI/CD |
-| **CI/CD Pipelines** | Automated deployment |
+- Built an Angular frontend and FastAPI backend with role-based workflows, JWT authentication, SQLAlchemy models, and migration support.
+- Added image-based repair analysis with YOLO, offline Ollama assistance, speech transcription, technician ranking, and service-request lifecycle management.
+- Covered contracts, identity, lifecycle behavior, technician ranking, and end-to-end workflows with a pytest suite.
 
----
+**Stack:** Python, FastAPI, Angular, TypeScript, SQLAlchemy, PostgreSQL, YOLO, PyTorch, Ollama
 
-## Featured Projects
+### [Self-RAG MCP System](https://github.com/BYDiii-Hashmanii/self_Rag)
 
-### Self-Reflective RAG System
+A retrieval-augmented generation system that evaluates, rewrites, verifies, and regenerates answers before returning them.
 
-**Intelligent retrieval system with autonomous reasoning and adaptive querying**
+- Implemented a LangGraph state machine with retrieval decisions, relevance grading, query rewriting, support grading, and utility evaluation.
+- Added PDF ingestion and content-derived chunk identifiers for repeatable upserts into persistent ChromaDB storage.
+- Exposed retrieval, groundedness checking, collection metadata, and document ingestion through an async FastMCP server.
 
-- **What I Built:** Multi-stage RAG pipeline with relevance evaluation, agentic query reformulation, self-grading mechanism, adaptive context filtering, and conversation memory
-- **Architecture:** LangGraph-based multi-agent workflow, LLM-powered relevance assessment, query rewriting agents, grounded verification loops, dynamic regeneration
-- **Tech Stack:** Python, LangChain, LangGraph, OpenAI, Pinecone, PostgreSQL
+**Stack:** Python, LangGraph, LangChain, ChromaDB, Sentence Transformers, Groq, FastMCP
 
-[View Repository](https://github.com/BYDiii-Hashmanii/self_Rag)
+### [Company HR Policies Bot](https://github.com/BYDiii-Hashmanii/company_hr_policies_bot)
 
----
+A conversational HR knowledge system designed around policy retrieval and contextual memory.
 
-### Agentic Chatbot with LangGraph
+- Combined LangGraph routing with PostgreSQL-backed long-term memory, Redis caching, and pgvector embeddings.
+- Added short-term conversation state, token-aware context management, thread APIs, and retrieval response formatting.
+- Containerized the application and supporting services with Docker Compose.
 
-**Intelligent conversational system with tool integration and multi-step reasoning**
+**Stack:** Python, LangGraph, LangChain, PostgreSQL, pgvector, Redis, Groq, Docker
 
-- **What I Built:** Stateful multi-turn conversation handler with tool execution, reasoning loop integration, and context management
-- **Architecture:** LangGraph workflow design, tool calling framework, state persistence, multi-step reasoning
-- **Tech Stack:** Python, LangGraph, LangChain, OpenAI
+### [Advanced Security Camera System](https://github.com/BYDiii-Hashmanii/Advanced_Security_camera_system)
 
-[View Repository](https://github.com/BYDiii-Hashmanii/simple_langraph_chatbot)
+A real-time monitoring platform for camera input, face recognition, and security event reporting.
 
----
+- Built a FastAPI backend for camera monitoring, recognition sessions, database persistence, and PDF report generation.
+- Integrated DeepFace, TensorFlow, OpenCV, WebAuthn, and SQLAlchemy in a structured backend.
+- Developed an Angular and Tailwind CSS interface for monitoring and system interaction.
 
-### Enterprise HR Knowledge Assistant
+**Stack:** Python, FastAPI, Angular, TypeScript, DeepFace, TensorFlow, OpenCV, PostgreSQL, SQLAlchemy
 
-**RAG-powered system for managing HR policies and automating knowledge access**
+### [Deforestation and Flood Prediction](https://github.com/BYDiii-Hashmanii/Deforestation_and_Flood_Prediction)
 
-- **What I Built:** Production RAG system with document ingestion, semantic retrieval, and policy-specific response generation
-- **Architecture:** Document processing pipeline, vector embeddings, relevance ranking, multi-document context merging
-- **Tech Stack:** Python, LangChain, Pinecone, Flask, PostgreSQL
+A local inference application for flood probability estimation and forest-cover classification from environmental data.
 
-[View Repository](https://github.com/BYDiii-Hashmanii/company_hr_policies_bot)
+- Combined tabular flood modeling with LightGBM and raster-based land-cover classification using TensorFlow/Keras.
+- Added geospatial processing with Rasterio and GeoPandas and a FastAPI/Streamlit interface for experimentation.
+- Documented model and inference limitations to distinguish a development demo from an operational environmental system.
 
----
+**Stack:** Python, TensorFlow, Keras, LightGBM, FastAPI, Streamlit, GeoPandas, Rasterio, OpenCV
 
-### Brain Tumor Detection System
+## Current Focus
 
-**Computer vision pipeline using YOLO for real-time medical imaging analysis**
+- Designing grounded agentic RAG workflows with observable retrieval and evaluation stages
+- Building reliable LLM integrations with structured state, tool access, caching, and fallback behavior
+- Applying computer vision and machine learning to complete, usable applications
+- Strengthening backend contracts, database design, testing, and deployment practices
 
-- **What I Built:** Deep learning model for medical image classification, real-time inference system, result visualization
-- **Architecture:** YOLO 11 fine-tuning, image preprocessing pipeline, confidence scoring, batch processing
-- **Tech Stack:** Python, PyTorch, OpenCV, YOLO, Flask
+## Connect
 
-[View Repository](https://github.com/BYDiii-Hashmanii/BrainTumor-Detection)
-
----
-
-### NLP with Semantic Search & RAG
-
-**Production-ready retrieval pipeline with vector database optimization**
-
-- **What I Built:** Semantic search engine with Pinecone integration, relevance grading, and retrieval pipeline
-- **Architecture:** Text embeddings optimization, vector database indexing, hybrid search strategies, result ranking
-- **Tech Stack:** Python, LangChain, Pinecone, Hugging Face, OpenAI
-
-[View Repository](https://github.com/BYDiii-Hashmanii/nlp_sample_with_simple_Rag)
-
----
-
-### PDF Intelligence System
-
-**LangChain-based system for parsing and retrieving information from PDFs**
-
-- **What I Built:** Document parser, semantic search across documents, context-aware extraction
-- **Architecture:** PDF processing pipeline, document chunking, embedding generation, retrieval chains
-- **Tech Stack:** Python, LangChain, OpenAI, Flask
-
-[View Repository](https://github.com/BYDiii-Hashmanii/Langchain_Pdf_work)
-
----
-
-### Deep Learning Model Comparison
-
-**Comparative study of CNN architectures with transfer learning**
-
-- **What I Built:** LeNet, ResNet, ResNet50 implementations with transfer learning on custom datasets
-- **Architecture:** Model architecture comparison, transfer learning pipeline, evaluation metrics
-- **Tech Stack:** Python, PyTorch, TensorFlow, Scikit-learn
-
-[View Repository](https://github.com/BYDiii-Hashmanii/Cnn_model)
-
----
-
-### Sequential Learning: Next Word Prediction
-
-**LSTM-based language model for text generation**
-
-- **What I Built:** Recurrent neural network for sequence-to-sequence learning and text generation
-- **Architecture:** LSTM cell design, sequence modeling, output probability distribution
-- **Tech Stack:** Python, TensorFlow, Keras
-
-[View Repository](https://github.com/BYDiii-Hashmanii/next_word_prediction)
-
----
-
-### Student Mental Health Prediction
-
-**Gradient Boosting model for depression risk assessment**
-
-- **What I Built:** Predictive ML model with feature engineering and proper evaluation metrics
-- **Architecture:** Data preprocessing, feature selection, model training, cross-validation
-- **Tech Stack:** Python, Scikit-learn, XGBoost, Pandas
-
-[View Repository](https://github.com/BYDiii-Hashmanii/Student_depression_Analysis)
-
----
-
-## Currently Exploring & Building
-
-<div style="padding: 20px; border-left: 4px solid #58a6ff; background-color: rgba(88, 166, 255, 0.05);">
-
-**Advanced Agentic RAG**
-Taking RAG beyond retrieval into true multi-agent reasoning systems with tool use and planning.
-
-**AI Automation at Scale**
-Building frameworks for business process automation with LLM-powered decision making.
-
-**LLM Applications & MCP**
-Exploring Model Context Protocol for standardized tool integration and multi-tool orchestration.
-
-**Computer Vision in Production**
-Scaling CV models with optimization, quantization, and real-time inference.
-
-**Hybrid Retrieval Systems**
-Combining semantic search, BM25, and graph-based retrieval for maximum recall and precision.
-
-**AI Backend Infrastructure**
-Building scalable APIs for AI model serving with monitoring, caching, and optimization.
-
-</div>
-
----
-
-## Connect With Me
-
-<div align="center">
-
-**[LinkedIn](https://linkedin.com)** | **[Portfolio](#)** | **[GitHub](https://github.com/BYDiii-Hashmanii)** | **[Email](#)**
-
-</div>
-
-<div align="center" style="margin-top: 50px; padding: 20px 0; border-top: 2px solid #7928ca;">
-
-**Building intelligent systems that actually work.**
-
-</div>
+- [GitHub](https://github.com/BYDiii-Hashmanii)
+- [Portfolio repository](https://github.com/BYDiii-Hashmanii/My_portfolio)
